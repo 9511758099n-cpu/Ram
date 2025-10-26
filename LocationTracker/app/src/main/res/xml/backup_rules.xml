@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Exclude sensitive location data from backup -->
+    <exclude domain="database" />
+    <exclude domain="sharedpref" />
+    
+    <!-- Include only app configuration -->
+    <include domain="file" path="." />
+</full-backup-content>
